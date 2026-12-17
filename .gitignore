@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.env
+
+# Datasets & large archives (download via prepare_and_train.py)
+split_dataset/
+*.zip
+*.tar.gz
+Dataset/
+
+# Local backups & university submission artifacts
+webapp_backup*.py
+S24CSEU1675_F05/
+Project report final.docx
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
